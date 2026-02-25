@@ -1,6 +1,9 @@
 # TmForever-PreRelease-OfflinePatch
 A patch for Pre-Release versions of TrackMania Forever to remove the online master server check.
 
+## How to use
+Copy the **TMFOffline.asi** file into the game directory. You need to use either an ASI loader (like [Ultimate-ASI-Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/)) or inject the file it via [Cheat Engine](https://www.cheatengine.org/) before selecting a profile.
+
 ## Compatible versions
 This patch is currently compatible with the following games:
 * TmNationsForever Beta4
