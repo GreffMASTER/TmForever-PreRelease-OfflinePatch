@@ -34,7 +34,7 @@ This project uses the [minhook](https://github.com/TsudaKageyu/minhook) library.
 
 **Q:** How?  
 **A:** The patch does two things:
-1. Flips a `JNZ` instruction to `JN` in order to skip the "*You must be connected to the internet*" dialog.
+1. Flips a `JNZ` instruction to `JZ` in order to skip the "*You must be connected to the internet*" dialog.
 2. The **packlist** data is injected before installing pack files.  
 
 The second step is needed, because the game only accepts the packlist received from the master server.

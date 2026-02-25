@@ -91,44 +91,43 @@ void UnInitHooks()
 bool CheckTMFVersion()
 {
     printf("Checking TmForever version...\n");
-    
     /*
-    printf("TMNFB4: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_BETA4 + 0x6767);
-    printf("TMNFB5: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_BETA5 + 0x6767);
-    printf("TMNFRC1: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC1 + 0x6767);
-    printf("TMNFRC2: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC2 + 0x6767);
-    printf("TMNFRC3: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC3 + 0x6767);
+    // Use to get expected value for each version
+    printf("TMNFB4: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_BETA4);
+    printf("TMNFB5: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_BETA5);
+    printf("TMNFRC1: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC1);
+    printf("TMNFRC2: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC2);
+    printf("TMNFRC3: %08X\n", *(int*)OPCODE_MENUCHECK_TMNF_RC3);
     */
-
-    if((*(int*)OPCODE_MENUCHECK_TMNF_BETA4 + 0x6767) == 0x000138EC)
+    if(*(int*)OPCODE_MENUCHECK_TMNF_BETA4 == 0x0000D185)
     {
         printf("TmNationsForeverBeta4 Detected, setting addresses...\n");
         FUN_INSTALLPACKS = FUN_INSTALLPACKS_TMNF_BETA4;
         OPCODE_MENUCHECK = OPCODE_MENUCHECK_TMNF_BETA4;
         return true;
     }
-    if((*(int*)OPCODE_MENUCHECK_TMNF_BETA5 + 0x6767) == 0x00012DEC)
+    if(*(int*)OPCODE_MENUCHECK_TMNF_BETA5 == 0x0000C685)
     {
         printf("TmNationsForeverBeta5 Detected, setting addresses...\n");
         FUN_INSTALLPACKS = FUN_INSTALLPACKS_TMNF_BETA5;
         OPCODE_MENUCHECK = OPCODE_MENUCHECK_TMNF_BETA5;
         return true;
     }
-    if((*(int*)OPCODE_MENUCHECK_TMNF_RC1 + 0x6767) == 0x000139EC)
+    if(*(int*)OPCODE_MENUCHECK_TMNF_RC1 == 0x0000D285)
     {
         printf("TmNationsForeverRC1 Detected, setting addresses...\n");
         FUN_INSTALLPACKS = FUN_INSTALLPACKS_TMNF_RC1;
         OPCODE_MENUCHECK = OPCODE_MENUCHECK_TMNF_RC1;
         return true;
     }
-    if((*(int*)OPCODE_MENUCHECK_TMNF_RC2 + 0x6767) == 0x000139EC)
+    if(*(int*)OPCODE_MENUCHECK_TMNF_RC2 == 0x0000D285)
     {
         printf("TmNationsForeverRC2 Detected, setting addresses...\n");
         FUN_INSTALLPACKS = FUN_INSTALLPACKS_TMNF_RC2;
         OPCODE_MENUCHECK = OPCODE_MENUCHECK_TMNF_RC2;
         return true;
     }
-    if((*(int*)OPCODE_MENUCHECK_TMNF_RC3 + 0x6767) == 0x000139EC)
+    if(*(int*)OPCODE_MENUCHECK_TMNF_RC3 == 0x0000D285)
     {
         printf("TmNationsForeverRC3 Detected, setting addresses...\n");
         FUN_INSTALLPACKS = FUN_INSTALLPACKS_TMNF_RC3;
